@@ -1,0 +1,39 @@
+{
+  "name": "geran-electronic",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "node server.js",
+    "db:setup": "node scripts/setup-db.js",
+    "admin:setup": "node scripts/bootstrap-admin.js"
+  },
+  "description": "E-Commerce e Catalogo Web App per Geran Electronic con video dimostrativi, foto HD e gestione ordini.",
+  "keywords": [
+    "geran-electronic",
+    "e-commerce",
+    "droni",
+    "hard-disk",
+    "power-bank",
+    "cuffie",
+    "react"
+  ],
+  "author": "Geran Electronic",
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "autoprefixer": "^10.4.20",
+    "dotenv": "^18.0.10",
+    "nodemailer": "^11.4.1",
+    "postcss": "^8.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.17"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.6"
+  }
+}
